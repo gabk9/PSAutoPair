@@ -76,6 +76,8 @@ sudo apt update
 sudo apt install git xclip
 ```
 
+--- 
+
 ### Linux (Arch based distros)
 
 ```bash
