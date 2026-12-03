@@ -38,7 +38,7 @@ PSAutoPair fixes it by detecting the paste and inserting the text literally.
 | Platform                     | Status         |
 | ---------------------------- | :------------- |
 | Windows (PowerShell 7)       | ✅ Supported   |
-| Windows PowerShell 5.1       | ⚠️ Untested    |
+| Windows PowerShell 5.1       | ✅ Supported   |
 | Linux                        | ⚠️ Untested    |
 | macOS                        | ⚠️ Untested    |
 
