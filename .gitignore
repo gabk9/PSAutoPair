@@ -1,0 +1,9 @@
+# Local PowerShell repository used to test Install-Module
+PSRepo/
+*.nupkg
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
