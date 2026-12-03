@@ -42,8 +42,6 @@ PSAutoPair fixes it by detecting the paste and inserting the text literally.
 | Linux                        | ⚠️ Untested    |
 | macOS                        | ⚠️ Untested    |
 
-Tested on Windows 11 with PowerShell 7 and Windows Terminal.
-
 ---
 
 ## Dependencies
